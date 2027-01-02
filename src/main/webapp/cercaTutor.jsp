@@ -515,10 +515,6 @@
 
                                 <div class="card-actions">
                                     <a href="${pageContext.request.contextPath}/ProfiloTutorServlet?idTutor=${tutor.idUtente}"
-                                       class="btn btn-outline-neutral">
-                                        Vedi Profilo
-                                    </a>
-                                    <a href="${pageContext.request.contextPath}/ProfiloTutorServlet?idTutor=${t.idUtente}"
                                        class="btn btn-primary">
                                         Prenota Lezione
                                     </a>
@@ -534,7 +530,7 @@
 </main>
 
 <footer class="footer">
-    TutorFinder Platform © 2026 — Modello di Analisi & System Design
+    TutorFinder Platform © 2026
 </footer>
 
 <!-- Apertura/chiusura menu profilo -->
